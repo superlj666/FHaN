@@ -1,0 +1,115 @@
+{
+  "weights": {
+    "vit_b_16-c867db91.pth": "c867db91d3e12c6cbadabb610d73c24a546bf82d8c03a9fea34f43a712ddb0e9",
+    "resnet50-11ad3fa6.pth": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca"
+  },
+  "bert": {
+    "config.json": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20",
+    "model.safetensors": "68d45e234eb4a928074dfd868cead0219ab85354cc53d20e772753c6bb9169d3",
+    "tokenizer.json": "ce64fce797c24f68df90b40a3f74f579b336a493db14bd583fd520ea0d8c9a98",
+    "tokenizer_config.json": "a025160ef0431f1a392f6f050c1310f4c5d9fb6f275932dbccba73c4d214bf10",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "datasets": {
+    "c100-linear": {
+      "rows": {
+        "train": 50000,
+        "test": 10000
+      },
+      "inputs": {},
+      "features": {
+        "train": "188de6017837d54c69d50f18ad85ff21bf652a7dfe6b27c3e7ce052386d4cfad",
+        "test": "e435bd0524b0076a444db6f151a27ece19711bdc3816666572576756326aa63a"
+      }
+    },
+    "food-res": {
+      "rows": {
+        "train": 75750,
+        "test": 25250
+      },
+      "inputs": {
+        "food-101.tar.gz": "d97d15e438b7f4498f96086a4f7e2fa42a32f2712e87d3295441b2b6314053a4"
+      },
+      "features": {
+        "train": "849abe5dc38943724cc804062fe8c0c603532dd928a34ffe93faee41d527f054",
+        "test": "0d1e41ad96bc27f6e8a8b371ba79d8ff210deb566883df771be8476bd4f05094"
+      }
+    },
+    "office-vit": {
+      "rows": {
+        "train": 9554,
+        "val": 3017,
+        "test": 3017
+      },
+      "inputs": {},
+      "features": {
+        "train": "5fdd558d824ce67c90bdf5dbbf82b62cbed9cbf085a3c487f4deabc691c7b410",
+        "val": "658159f9c387a93a75d92774793225dcb8dca8e843e38d5adffb4d09758e3d36",
+        "test": "3371a2f32a692485a235547bd65373658e316b67f1184673ca018f467c273442"
+      }
+    },
+    "clinc-bert": {
+      "rows": {
+        "train": 15000,
+        "val": 3000,
+        "test": 4500
+      },
+      "inputs": {
+        "clinc-full.json": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0"
+      },
+      "features": {
+        "train": "4deb3914edb3b877cfd8c7e51ea93f5ef0c177fde7d6e562ae0d43007fd0b027",
+        "val": "d443b11083e3ee6988d0f262134d24aabf332cffce1c9acdc022ee0da45c35d9",
+        "test": "ed4751ca6dd9072b1ea7614fe64b3ab78354056cf07945726c29ca2e0732b0da"
+      },
+      "truncated": {
+        "train": 0,
+        "val": 0,
+        "test": 0
+      }
+    },
+    "bank-bert": {
+      "rows": {
+        "train": 9000,
+        "test": 3080,
+        "val": 1003
+      },
+      "inputs": {
+        "bank-train.csv": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+        "bank-test.csv": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d"
+      },
+      "features": {
+        "train": "22aca3cbef649c610e167c43bf93e3921605d118b74e0eeab9610017b2f3de26",
+        "test": "08238a12afb77b5833d0086537efadb6601a973ee68e5bf59c7bf44ce0774f1f",
+        "val": "cb7fd7c7b7098b41be3b9c256a45d25982a7f169d0963bd598e86f67938ee4e5"
+      },
+      "truncated": {
+        "train": 30,
+        "test": 5,
+        "val": 0
+      }
+    },
+    "ledgar-bert": {
+      "rows": {
+        "train": 60000,
+        "val": 10000,
+        "test": 10000
+      },
+      "inputs": {
+        "train": "e2901d9e019f5652dadda839d488155c681e50b90bd33f00574949418827867d",
+        "val": "55ef0deada1ed75bbf13c68fdd1c1a1ebfa5b09176d5e68b92499234f51d6c9f",
+        "test": "af9ed0ec09545d39449ffddca3996a1a7774e2bd0a9d6fc09d4e9dd067892a7a"
+      },
+      "features": {
+        "train": "7e7c1c9d1b3689fde88b36c858051caf2fad4238c3607b1b0807473d7dd97207",
+        "val": "5ef8ee37d396a8c180596ef60fc029846e9ecfc92f6f7a4e7764d287e4ea578a",
+        "test": "ea0004f2dda53cde7527bed0011102f20fcaaa8b5510204dedcebbdff48f93b0"
+      },
+      "truncated": {
+        "train": 43216,
+        "val": 7104,
+        "test": 6793
+      }
+    }
+  }
+}
